@@ -245,6 +245,156 @@
 
         <div class="stack-grid">
           <article class="card card--interactive reveal">
+            <!-- RUPAMS Image Drawer -->
+            <div class="image-drawer is-open" data-drawer>
+              <div class="image-drawer__bar">
+                <button
+                  type="button"
+                  class="image-drawer__toggle pressable"
+                  aria-expanded="true"
+                  aria-controls="rupams-drawer-panel"
+                >
+                  <svg class="image-drawer__icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <rect x="2" y="3" width="12" height="10" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="5.5" cy="6.2" r="1" fill="currentColor"/>
+                    <path d="M3 11.5L6.5 8.5L9.2 10.8L11.2 9.2L13.5 11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Screenshots</span>
+                  <span class="image-drawer__count mono" data-drawer-count>01 / 03</span>
+                  <svg class="image-drawer__chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+
+                <div class="image-drawer__controls">
+                  <button
+                    type="button"
+                    class="drawer-btn pressable"
+                    data-drawer-prev
+                    aria-label="Previous RUPAMS screenshot"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M9.8 3.5L5.2 8L9.8 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="drawer-btn pressable"
+                    data-drawer-next
+                    aria-label="Next RUPAMS screenshot"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M6.2 3.5L10.8 8L6.2 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="drawer-btn pressable"
+                    data-drawer-expand
+                    aria-label="Expand active screenshot"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M6 2.5H2.5V6M10 2.5H13.5V6M6 13.5H2.5V10M10 13.5H13.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="image-drawer__panel" id="rupams-drawer-panel">
+                <div class="image-drawer__inner">
+                  <button
+                    type="button"
+                    class="image-drawer__stage pressable"
+                    data-drawer-stage
+                    aria-label="Open full-size screenshot preview"
+                  >
+                    <img
+                      src="assets/project%20images/rupams_img1.png"
+                      alt="RUPAMS Institutional Portal and Role Sign-In interface"
+                      class="image-drawer__img"
+                      data-drawer-main-img
+                      width="1521"
+                      height="772"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                    <span class="image-drawer__zoom-hint mono" aria-hidden="true">Expand</span>
+                  </button>
+
+                  <div class="image-drawer__footer">
+                    <p class="image-drawer__caption" data-drawer-caption>
+                      01 &mdash; Institutional Portal &amp; Role Sign-In
+                    </p>
+
+                    <div class="image-drawer__thumbs" role="tablist" aria-label="RUPAMS screenshot thumbnails">
+                      <button
+                        type="button"
+                        class="image-drawer__thumb is-active pressable"
+                        role="tab"
+                        aria-selected="true"
+                        data-thumb-index="0"
+                        data-src="assets/project%20images/rupams_img1.png"
+                        data-alt="RUPAMS Institutional Portal and Role Sign-In interface"
+                        data-caption="01 — Institutional Portal &amp; Role Sign-In"
+                        aria-label="View screenshot 1: Institutional Portal and Role Sign-In"
+                      >
+                        <img
+                          src="assets/project%20images/rupams_img1.png"
+                          alt=""
+                          width="1521"
+                          height="772"
+                          loading="lazy"
+                          decoding="async"
+                        >
+                      </button>
+
+                      <button
+                        type="button"
+                        class="image-drawer__thumb pressable"
+                        role="tab"
+                        aria-selected="false"
+                        data-thumb-index="1"
+                        data-src="assets/project%20images/rupams_img2.png"
+                        data-alt="RUPAMS Facility and Key Utilization Dashboard"
+                        data-caption="02 — Facility &amp; Key Utilization Dashboard"
+                        aria-label="View screenshot 2: Facility and Key Utilization Dashboard"
+                      >
+                        <img
+                          src="assets/project%20images/rupams_img2.png"
+                          alt=""
+                          width="1521"
+                          height="746"
+                          loading="lazy"
+                          decoding="async"
+                        >
+                      </button>
+
+                      <button
+                        type="button"
+                        class="image-drawer__thumb pressable"
+                        role="tab"
+                        aria-selected="false"
+                        data-thumb-index="2"
+                        data-src="assets/project%20images/rupams_img3.png"
+                        data-alt="RUPAMS Dean's Office Key Counter Station and live key cabinet sensors"
+                        data-caption="03 — Dean's Office Key Counter Station"
+                        aria-label="View screenshot 3: Dean's Office Key Counter Station"
+                      >
+                        <img
+                          src="assets/project%20images/rupams_img3.png"
+                          alt=""
+                          width="1518"
+                          height="773"
+                          loading="lazy"
+                          decoding="async"
+                        >
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div class="card__top">
               <div>
                 <div class="card__title-row">
@@ -301,6 +451,168 @@
           </article>
 
           <article class="card card--interactive reveal" data-reveal-delay="80">
+            <!-- UrStats Image Drawer -->
+            <div class="image-drawer is-open" data-drawer>
+              <div class="image-drawer__bar">
+                <button
+                  type="button"
+                  class="image-drawer__toggle pressable"
+                  aria-expanded="true"
+                  aria-controls="urstats-drawer-panel"
+                >
+                  <svg class="image-drawer__icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <rect x="2" y="3" width="12" height="10" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="5.5" cy="6.2" r="1" fill="currentColor"/>
+                    <path d="M3 11.5L6.5 8.5L9.2 10.8L11.2 9.2L13.5 11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Screenshots</span>
+                  <span class="image-drawer__count mono" data-drawer-count>01 / 03</span>
+                  <svg class="image-drawer__chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+
+                <div class="image-drawer__controls">
+                  <button
+                    type="button"
+                    class="drawer-btn pressable"
+                    data-drawer-prev
+                    aria-label="Previous UrStats screenshot"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M9.8 3.5L5.2 8L9.8 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="drawer-btn pressable"
+                    data-drawer-next
+                    aria-label="Next UrStats screenshot"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M6.2 3.5L10.8 8L6.2 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="drawer-btn pressable"
+                    data-drawer-expand
+                    aria-label="Expand active UrStats screenshot"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M6 2.5H2.5V6M10 2.5H13.5V6M6 13.5H2.5V10M10 13.5H13.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="image-drawer__panel" id="urstats-drawer-panel">
+                <div class="image-drawer__inner">
+                  <div class="image-drawer__stage image-drawer__stage--scroll">
+                    <div
+                      class="image-drawer__scroll"
+                      data-drawer-scroll
+                      tabindex="0"
+                      role="region"
+                      aria-label="Scrollable UrStats screenshot preview"
+                    >
+                      <img
+                        src="assets/project%20images/urstat_img1.png"
+                        alt="UrStats Student Profile, Activity Statistics, and Enrolled Courses interface"
+                        class="image-drawer__img image-drawer__img--scroll"
+                        data-drawer-main-img
+                        data-drawer-open-img
+                        width="1920"
+                        height="1513"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </div>
+                    <span class="image-drawer__scroll-hint mono" aria-hidden="true">Scroll</span>
+                    <button
+                      type="button"
+                      class="image-drawer__zoom-hint image-drawer__zoom-btn mono pressable"
+                      data-drawer-expand
+                      aria-label="Expand UrStats screenshot"
+                    >
+                      Expand
+                    </button>
+                  </div>
+
+                  <div class="image-drawer__footer">
+                    <p class="image-drawer__caption" data-drawer-caption>
+                      01 &mdash; Student Profile, Statistics &amp; Courses
+                    </p>
+
+                    <div class="image-drawer__thumbs" role="tablist" aria-label="UrStats screenshot thumbnails">
+                      <button
+                        type="button"
+                        class="image-drawer__thumb is-active pressable"
+                        role="tab"
+                        aria-selected="true"
+                        data-thumb-index="0"
+                        data-src="assets/project%20images/urstat_img1.png"
+                        data-alt="UrStats Student Profile, Activity Statistics, and Enrolled Courses interface"
+                        data-caption="01 — Student Profile, Statistics &amp; Courses"
+                        aria-label="View screenshot 1: Student Profile, Statistics and Courses"
+                      >
+                        <img
+                          src="assets/project%20images/urstat_img1.png"
+                          alt=""
+                          width="1920"
+                          height="1513"
+                          loading="lazy"
+                          decoding="async"
+                        >
+                      </button>
+
+                      <button
+                        type="button"
+                        class="image-drawer__thumb pressable"
+                        role="tab"
+                        aria-selected="false"
+                        data-thumb-index="1"
+                        data-src="assets/project%20images/urstat_img2.png"
+                        data-alt="UrStats Course Detail and Activity Log Timeline interface"
+                        data-caption="02 — Course Detail &amp; Activity Log Timeline"
+                        aria-label="View screenshot 2: Course Detail and Activity Log Timeline"
+                      >
+                        <img
+                          src="assets/project%20images/urstat_img2.png"
+                          alt=""
+                          width="1920"
+                          height="1565"
+                          loading="lazy"
+                          decoding="async"
+                        >
+                      </button>
+
+                      <button
+                        type="button"
+                        class="image-drawer__thumb pressable"
+                        role="tab"
+                        aria-selected="false"
+                        data-thumb-index="2"
+                        data-src="assets/project%20images/urstat_img3.png"
+                        data-alt="UrStats Add Course Catalog interface"
+                        data-caption="03 — Add Course Catalog"
+                        aria-label="View screenshot 3: Add Course Catalog"
+                      >
+                        <img
+                          src="assets/project%20images/urstat_img3.png"
+                          alt=""
+                          width="1920"
+                          height="2062"
+                          loading="lazy"
+                          decoding="async"
+                        >
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div class="card__top">
               <div>
                 <div class="card__title-row">
@@ -582,6 +894,60 @@
       </div>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for Project Screenshots -->
+  <div
+    class="lightbox"
+    id="image-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    hidden
+  >
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__dialog">
+      <div class="lightbox__header">
+        <span class="lightbox__counter mono" id="lightbox-counter">01 / 03</span>
+        <p class="lightbox__caption" id="lightbox-caption"></p>
+        <div class="lightbox__actions">
+          <button
+            type="button"
+            class="drawer-btn pressable"
+            id="lightbox-prev"
+            aria-label="Previous screenshot"
+          >
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M9.8 3.5L5.2 8L9.8 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="drawer-btn pressable"
+            id="lightbox-next"
+            aria-label="Next screenshot"
+          >
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6.2 3.5L10.8 8L6.2 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="drawer-btn pressable"
+            id="lightbox-close"
+            data-lightbox-close
+            aria-label="Close screenshot preview"
+          >
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox__body">
+        <img src="" alt="" class="lightbox__img" id="lightbox-img">
+      </div>
+    </div>
+  </div>
 
   <!-- Screen reader live region for copy confirmations -->
   <div class="sr-only" id="live-status" aria-live="polite" aria-atomic="true"></div>
