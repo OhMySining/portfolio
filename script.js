@@ -38,6 +38,23 @@
     }
   }
 
+  function initOrgLogoFallback() {
+    const logos = document.querySelectorAll(".org-logo__img");
+    logos.forEach((img) => {
+      const container = img.closest(".org-logo");
+      if (!container) return;
+
+      const hideContainer = () => {
+        container.classList.add("is-hidden");
+      };
+
+      img.addEventListener("error", hideContainer);
+      if (img.complete && img.naturalWidth === 0) {
+        hideContainer();
+      }
+    });
+  }
+
   /* ------------------------------------------------------------------------
      2. Scroll Progress Indicator
      ------------------------------------------------------------------------ */
@@ -307,6 +324,7 @@
      ------------------------------------------------------------------------ */
   document.addEventListener("DOMContentLoaded", function () {
     initAvatarFallback();
+    initOrgLogoFallback();
     initScrollProgress();
     initScrollReveal();
     initScrollSpy();
