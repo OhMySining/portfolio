@@ -151,7 +151,9 @@
         activeId = sections[sections.length - 1].id;
       } else {
         for (let i = sections.length - 1; i >= 0; i--) {
-          if (sections[i].offsetTop <= scrollPosition) {
+          const sectionTop =
+            sections[i].getBoundingClientRect().top + window.scrollY;
+          if (sectionTop <= scrollPosition) {
             activeId = sections[i].id;
             break;
           }

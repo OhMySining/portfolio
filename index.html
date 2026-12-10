@@ -52,197 +52,194 @@
   </header>
 
   <main class="site-main">
-    <!-- Hero / Profile Section -->
-    <section class="hero section" aria-labelledby="hero-name">
-      <div class="container">
-        <div class="hero__card reveal">
-          <div class="hero__identity">
-            <!-- Profile picture from assets/images/profile_picture.png with fallback to assets/img/profile.jpg and DC initials -->
-            <div class="avatar-frame" id="avatar-frame" data-fallback-src="assets/img/profile.jpg">
-              <img
-                src="assets/images/profile_picture.png"
-                alt="Darrel Christian N. Ceñir profile photo"
-                class="profile-avatar"
-                id="profile-avatar"
-                width="104"
-                height="104"
-                decoding="async"
-              >
-              <span class="avatar-initials" id="avatar-initials" aria-hidden="true">DC</span>
+    <div class="container portfolio-layout">
+      <!-- Sticky Left Profile Sidebar -->
+      <aside class="profile-rail" aria-label="Profile overview">
+        <section class="hero" aria-labelledby="hero-name">
+          <div class="hero__card reveal">
+            <div class="hero__identity">
+              <!-- Profile picture from assets/images/profile_picture.png with fallback to assets/img/profile.jpg and DC initials -->
+              <div class="avatar-frame" id="avatar-frame" data-fallback-src="assets/img/profile.jpg">
+                <img
+                  src="assets/images/profile_picture.png"
+                  alt="Darrel Christian N. Ceñir profile photo"
+                  class="profile-avatar"
+                  id="profile-avatar"
+                  width="96"
+                  height="96"
+                  decoding="async"
+                >
+                <span class="avatar-initials" id="avatar-initials" aria-hidden="true">DC</span>
+              </div>
+
+              <div class="hero__headings">
+                <p class="eyebrow mono">Portfolio</p>
+                <h1 class="hero__name" id="hero-name">Darrel Christian N. Ceñir</h1>
+                <p class="hero__role">
+                  Computer Science Student &middot; Aspiring Data Analyst &amp; Software Developer
+                </p>
+              </div>
             </div>
 
-            <div class="hero__headings">
-              <p class="eyebrow mono">Portfolio</p>
-              <h1 class="hero__name" id="hero-name">Darrel Christian N. Ceñir</h1>
-              <p class="hero__role">
-                Computer Science Student &middot; Aspiring Data Analyst &amp; Software Developer
+            <div class="hero__about">
+              <p class="hero__about-label mono">About Me</p>
+              <p class="hero__about-text">
+                I am a third-year Computer Science student at the University of Rizal System – Morong Campus aspiring to become a <strong>Data Analyst</strong>. Through hands-on experience in HRIS data auditing, SQL and MySQL database management, and spreadsheet workflows, I enjoy turning raw records into clear, accurate, and actionable insights.
               </p>
             </div>
-          </div>
 
-          <div class="hero__meta-bar">
-            <span class="meta-item">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M8 14.5C8 14.5 13 10.2 13 6.5C13 3.73858 10.7614 1.5 8 1.5C5.23858 1.5 3 3.73858 3 6.5C3 10.2 8 14.5 8 14.5Z" stroke="currentColor" stroke-width="1.3"/>
-                <circle cx="8" cy="6.5" r="1.75" stroke="currentColor" stroke-width="1.3"/>
-              </svg>
-              <span>Binangonan, Rizal</span>
-            </span>
+            <div class="hero__meta-bar">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M8 14.5C8 14.5 13 10.2 13 6.5C13 3.73858 10.7614 1.5 8 1.5C5.23858 1.5 3 3.73858 3 6.5C3 10.2 8 14.5 8 14.5Z" stroke="currentColor" stroke-width="1.3"/>
+                  <circle cx="8" cy="6.5" r="1.75" stroke="currentColor" stroke-width="1.3"/>
+                </svg>
+                <span>Binangonan, Rizal</span>
+              </span>
 
-            <span class="meta-divider" aria-hidden="true">&middot;</span>
+              <button
+                type="button"
+                class="copy-chip pressable"
+                data-copy="09082553757"
+                data-label="09082553757"
+                aria-label="Copy phone number 09082553757"
+              >
+                <svg class="copy-chip__icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 2.5H6L7.2 5.5L5.7 6.5C6.4 7.95 7.55 9.1 9 9.8L10 8.3L13 9.5V12C13 12.83 12.33 13.5 11.5 13.5C6.8 13.2 2.8 9.2 2.5 4.5C2.5 3.67 3.17 2.5 3.5 2.5Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+                </svg>
+                <span class="copy-chip__text mono">09082553757</span>
+                <span class="copy-chip__badge">Copy</span>
+              </button>
 
-            <button
-              type="button"
-              class="copy-chip pressable"
-              data-copy="09082553757"
-              data-label="09082553757"
-              aria-label="Copy phone number 09082553757"
-            >
-              <svg class="copy-chip__icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3.5 2.5H6L7.2 5.5L5.7 6.5C6.4 7.95 7.55 9.1 9 9.8L10 8.3L13 9.5V12C13 12.83 12.33 13.5 11.5 13.5C6.8 13.2 2.8 9.2 2.5 4.5C2.5 3.67 3.17 2.5 3.5 2.5Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
-              </svg>
-              <span class="copy-chip__text mono">09082553757</span>
-              <span class="copy-chip__badge">Copy</span>
-            </button>
-
-            <span class="meta-divider" aria-hidden="true">&middot;</span>
-
-            <button
-              type="button"
-              class="copy-chip pressable"
-              data-copy="darrelcenir004@gmail.com"
-              data-label="darrelcenir004@gmail.com"
-              aria-label="Copy email address darrelcenir004@gmail.com"
-            >
-              <svg class="copy-chip__icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.25"/>
-                <path d="M2.5 4.5L8 8.5L13.5 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <span class="copy-chip__text">darrelcenir004@gmail.com</span>
-              <span class="copy-chip__badge">Copy</span>
-            </button>
-          </div>
-
-          <div class="hero__actions">
-            <a
-              href="https://github.com/OhMySining"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--primary pressable"
-            >
-              <span>GitHub</span>
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-
-            <a
-              href="https://facebook.com/darrelcenir"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--secondary pressable"
-            >
-              <span>Facebook</span>
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-
-            <a href="mailto:darrelcenir004@gmail.com" class="btn btn--ghost pressable">
-              <span>Send Email</span>
-            </a>
-
-            <a href="#projects" class="btn btn--ghost pressable">
-              <span>View Projects</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section class="section" id="education" aria-labelledby="education-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index mono" aria-hidden="true">01</span>
-          <h2 class="section-title" id="education-heading">Education</h2>
-        </div>
-
-        <article class="card reveal">
-          <div class="card__top">
-            <div class="card__brand">
-              <div class="org-logo">
-                <img
-                  src="assets/images/urs_logo.png"
-                  alt="University of Rizal System seal"
-                  class="org-logo__img"
-                  width="44"
-                  height="44"
-                  loading="lazy"
-                  decoding="async"
-                >
-              </div>
-              <div>
-                <h3 class="card__title">University of Rizal System – Morong Campus</h3>
-                <p class="card__subtitle">B.Sc. in Computer Science &middot; Third Year</p>
-              </div>
+              <button
+                type="button"
+                class="copy-chip pressable"
+                data-copy="darrelcenir004@gmail.com"
+                data-label="darrelcenir004@gmail.com"
+                aria-label="Copy email address darrelcenir004@gmail.com"
+              >
+                <svg class="copy-chip__icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.25"/>
+                  <path d="M2.5 4.5L8 8.5L13.5 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="copy-chip__text">darrelcenir004@gmail.com</span>
+                <span class="copy-chip__badge">Copy</span>
+              </button>
             </div>
-            <span class="date-tag mono">Aug 2024–Present</span>
-          </div>
 
-          <div class="card__highlights">
-            <span class="metric-pill mono">Current GPA: 1.26 (Dean's Lister)</span>
-          </div>
-        </article>
-      </div>
-    </section>
+            <div class="hero__actions">
+              <a
+                href="https://github.com/OhMySining"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary pressable"
+              >
+                <span>GitHub</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
 
-    <!-- Work Exposure Section -->
-    <section class="section" id="work-exposure" aria-labelledby="work-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index mono" aria-hidden="true">02</span>
-          <h2 class="section-title" id="work-heading">Work Exposure</h2>
-        </div>
+              <a
+                href="https://facebook.com/darrelcenir"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary pressable"
+              >
+                <span>Facebook</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
 
-        <article class="card reveal">
-          <div class="card__top">
-            <div class="card__brand">
-              <div class="org-logo org-logo--wide">
-                <img
-                  src="assets/images/panasonic_logo.svg"
-                  alt="Panasonic logo"
-                  class="org-logo__img org-logo__img--wide"
-                  width="132"
-                  height="88"
-                  loading="lazy"
-                  decoding="async"
-                >
-              </div>
-              <div>
-                <h3 class="card__title">Panasonic Philippines (PMPC)</h3>
-                <p class="card__subtitle">IT &amp; HR Department &middot; Summer Voluntary Internship</p>
-              </div>
+              <a href="mailto:darrelcenir004@gmail.com" class="btn btn--ghost pressable">
+                <span>Send Email</span>
+              </a>
             </div>
-            <span class="date-tag mono">May–June 2026</span>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right Editorial Content Column -->
+      <div class="content-column">
+        <!-- Education Section -->
+        <section class="section" id="education" aria-labelledby="education-heading">
+          <div class="section-header reveal">
+            <span class="section-index mono" aria-hidden="true">01</span>
+            <h2 class="section-title" id="education-heading">Education</h2>
           </div>
 
-          <ul class="bullet-list">
-            <li>Helped maintain the integrity of the Human Resources Information System (HRIS) by performing regular data audits and technical updates to ensure accurate employee digital records.</li>
-            <li>Coordinated the technical onboarding process for new hires, including configuring user accounts and providing initial training on internal HR portals and communication tools.</li>
-            <li>Collaborated with the IT team to automate manual HR workflows, such as leave requests or performance tracking, improving departmental efficiency and reducing data entry errors.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+          <article class="card reveal">
+            <div class="card__top">
+              <div class="card__brand">
+                <div class="org-logo">
+                  <img
+                    src="assets/images/urs_logo.png"
+                    alt="University of Rizal System seal"
+                    class="org-logo__img"
+                    width="44"
+                    height="44"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <div>
+                  <h3 class="card__title">University of Rizal System – Morong Campus</h3>
+                  <p class="card__subtitle">B.Sc. in Computer Science &middot; Third Year</p>
+                </div>
+              </div>
+              <span class="date-tag mono">Aug 2024–Present</span>
+            </div>
 
-    <!-- Featured Projects Section -->
-    <section class="section" id="projects" aria-labelledby="projects-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index mono" aria-hidden="true">03</span>
-          <h2 class="section-title" id="projects-heading">Featured Projects</h2>
-        </div>
+            <div class="card__highlights">
+              <span class="metric-pill mono">Current GPA: 1.26 (Dean's Lister)</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Work Exposure Section -->
+        <section class="section" id="work-exposure" aria-labelledby="work-heading">
+          <div class="section-header reveal">
+            <span class="section-index mono" aria-hidden="true">02</span>
+            <h2 class="section-title" id="work-heading">Work Exposure</h2>
+          </div>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <div class="card__brand">
+                <div class="org-logo org-logo--wide">
+                  <img
+                    src="assets/images/panasonic_logo.svg"
+                    alt="Panasonic logo"
+                    class="org-logo__img org-logo__img--wide"
+                    width="132"
+                    height="88"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <div>
+                  <h3 class="card__title">Panasonic Philippines (PMPC)</h3>
+                  <p class="card__subtitle">IT &amp; HR Department &middot; Summer Voluntary Internship</p>
+                </div>
+              </div>
+              <span class="date-tag mono">May–June 2026</span>
+            </div>
+
+            <ul class="bullet-list">
+              <li>Helped maintain the integrity of the Human Resources Information System (HRIS) by performing regular data audits and technical updates to ensure accurate employee digital records.</li>
+              <li>Coordinated the technical onboarding process for new hires, including configuring user accounts and providing initial training on internal HR portals and communication tools.</li>
+              <li>Collaborated with the IT team to automate manual HR workflows, such as leave requests or performance tracking, improving departmental efficiency and reducing data entry errors.</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="section" id="projects" aria-labelledby="projects-heading">
+          <div class="section-header reveal">
+            <span class="section-index mono" aria-hidden="true">03</span>
+            <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+          </div>
 
         <div class="stack-grid">
           <article class="card card--interactive reveal">
@@ -669,19 +666,17 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Certificates Section -->
-    <section class="section" id="certificates" aria-labelledby="certificates-heading">
-      <div class="container">
+      <!-- Certificates Section -->
+      <section class="section" id="certificates" aria-labelledby="certificates-heading">
         <div class="section-header reveal">
           <span class="section-index mono" aria-hidden="true">04</span>
           <h2 class="section-title" id="certificates-heading">Certificates</h2>
         </div>
 
-        <div class="stack-grid">
-          <article class="card reveal">
+        <div class="certificates-grid">
+          <article class="card card--span-2 reveal">
             <div class="card__top">
               <div>
                 <h3 class="card__title">AI Workshop at the University of Rizal System – Morong Campus</h3>
@@ -721,19 +716,17 @@
             </ul>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Technical Skills Section -->
-    <section class="section section--last" id="skills" aria-labelledby="skills-heading">
-      <div class="container">
+      <!-- Technical Skills Section -->
+      <section class="section section--last" id="skills" aria-labelledby="skills-heading">
         <div class="section-header reveal">
           <span class="section-index mono" aria-hidden="true">05</span>
           <h2 class="section-title" id="skills-heading">Technical Skills</h2>
         </div>
 
         <div class="skills-grid">
-          <article class="card skill-group reveal">
+          <article class="card skill-group card--span-2 reveal">
             <h3 class="skill-group__title">Programming Languages</h3>
             <ul class="skill-list">
               <li class="skill-pill mono">
@@ -881,8 +874,9 @@
             </ul>
           </article>
         </div>
+      </section>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
