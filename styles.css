@@ -1090,6 +1090,19 @@ button {
   gap: 16px;
 }
 
+.certificates-grid .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.certificates-grid .bullet-list {
+  margin-bottom: 18px;
+}
+
+.certificates-grid .card__footer {
+  margin-top: auto;
+}
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
